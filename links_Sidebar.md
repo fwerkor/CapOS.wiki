@@ -1,3 +1,0 @@
-- CapOS official website: [www.capos.org](https://www.capos.org)
-- CapOS official repo: [repo.capos.org](https://repo.capos.org)
-- FWERKOR official website: [www.fwerkor.com](https://www.fwerkor.com)
