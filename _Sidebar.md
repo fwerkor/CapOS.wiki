@@ -1,4 +1,4 @@
-# Welcome to the CapOS Project
+# CapOS Documentation
 
 ## Wikis
 
